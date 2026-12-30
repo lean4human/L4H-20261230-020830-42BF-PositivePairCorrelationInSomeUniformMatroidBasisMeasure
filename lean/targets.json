@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-020830-42BF-PositivePairCorrelationInSomeUniformMatroidBasisMeasure",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f2d37f75ff6bb6e0a8bcd67971a8ef3485266d2ec46a7ecf92d1fabade275b9c",
+      "source": {
+        "revision": "549a8b5cd0d8d7a605780ba46683d38a562db56a",
+        "path": "README.md",
+        "sha256": "45953a53d66a286352d052a7c2b6d73dd1c9ae96a093c6cc3d738bebc3929065",
+        "authors": [
+          "P. D. Seymour",
+          "D. J. A. Welsh"
+        ],
+        "locator": "Open Problem Garden 1757, discussion, paragraph two, final sentence",
+        "prior_credit": "The Garden and Pemantle credit the counterexample to P. D. Seymour and D. J. A. Welsh. Choe and Wagner give the binary representation and the strict count comparison."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a finite matroid with distinct ground elements $e,f$ such that a basis $B$ chosen uniformly from all bases satisfies $\\Pr(e,f\\in B)>\\Pr(e\\in B)\\Pr(f\\in B)$.",
+          "title": "Some matroids have a positively correlated pair in a random basis",
+          "value": "The strict inequality exhibits the limit of the extension from balanced matroids to all matroids."
+        },
+        "zh": {
+          "statement": "存在有限拟阵及其底集中的两个不同元素 $e,f$，使得从全部基中等概率选取 $B$ 时，有 $\\Pr(e,f\\in B)>\\Pr(e\\in B)\\Pr(f\\in B)$。",
+          "title": "某些拟阵的均匀随机基中存在正相关的元素对",
+          "value": "严格反向不等式说明平衡拟阵的结论不能推广到所有拟阵。"
+        }
+      }
+    }
+  }
 }
