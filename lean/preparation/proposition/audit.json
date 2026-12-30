@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The matrix has rank four so its basis candidates are exactly the four-column choices.",
+      "clause": "matroid",
+      "conclusion": "The eight-column example is an admissible witness for the finite existential proposition.",
+      "definitions": "A binary matrix represents the matroid whose independent sets are independent column subsets.",
+      "dependencies": "Gaussian elimination over two elements verifies column independence and the base count.",
+      "hypotheses": "No balance hypothesis is imposed, and the labels must lie in the resulting ground set.",
+      "nonvacuity": "The replay checked all seventy four-column subsets and found forty-eight bases.",
+      "quantifiers": "The negation uses existence over a natural ground-size parameter and a matroid on that finite type.",
+      "scope_and_credit": "The counterexample is credited to Seymour and Welsh, with the matrix printed by Choe and Wagner.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Membership of a single edge or element twice is outside the stated pairwise assertion.",
+      "clause": "pair",
+      "conclusion": "The pair in the joint count is exactly the pair used for the individual counts.",
+      "definitions": "Each singleton counts outcomes containing that element; the pair counts outcomes containing both.",
+      "dependencies": "The same set membership tests apply to all the sampled edge sets or bases.",
+      "hypotheses": "The elements lie in the edge set or matroid ground set as applicable and the two labels differ.",
+      "nonvacuity": "The triangle has adjacent distinct edges, and the reviewed matroid tests also admit parallel ground elements.",
+      "quantifiers": "The selected binary matroid has eight labeled columns, and columns one and eight are the designated pair.",
+      "scope_and_credit": "This is the pairwise assertion cited in the associated paragraph of the Garden discussion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A dependent pair would have zero joint count and cannot witness the strict inequality.",
+      "clause": "failure",
+      "conclusion": "The witness gives product 560 for the marginals and 576 for the joint times the total.",
+      "definitions": "Each marginal and the joint are ratios of the corresponding counts to the same total count.",
+      "dependencies": "A positive total of forty-eight allows clearing denominators without changing the strict direction.",
+      "hypotheses": "The ground elements must be different and a finite matroid has a nonempty basis collection.",
+      "nonvacuity": "The witness uses columns one and eight, with twenty-eight and twenty bases respectively and twelve together.",
+      "quantifiers": "The strict reverse inequality is required for one designated pair in the existential matroid.",
+      "scope_and_credit": "The source comparison gives strict positive correlation for the exact pair checked in the replay.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d17f7a95bdf74120504886421c351cf8400fa6c8babf29904e95e8691c5ab5d1",
+  "repository": "lean4human/L4H-20261230-020830-42BF-PositivePairCorrelationInSomeUniformMatroidBasisMeasure",
+  "reviewer_operation": "site-review-aCSQjloMhu0H1GqlSOiejPopd37lNdtWI9ikCFfwTpc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The final discussion sentence is the strict failure for some matroid. The displayed binary matrix on page four of Choe and Wagner reproduces the Seymour and Welsh example. I enumerated all rank-four columns and obtained 48 total bases, 28 and 20 marginal counts and 12 joint. The two count products are 560 and 576, in the required order. The pinned text, decoded bilingual statement and Lean use the same hypothesis and conclusion. Each assigned clause was compared with the cited source.",
+  "source_digest": "45953a53d66a286352d052a7c2b6d73dd1c9ae96a093c6cc3d738bebc3929065",
+  "target_id": "proposition"
+}

@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f2d37f75ff6bb6e0a8bcd67971a8ef3485266d2ec46a7ecf92d1fabade275b9c",
-      "source": {
-        "revision": "549a8b5cd0d8d7a605780ba46683d38a562db56a",
-        "path": "README.md",
-        "sha256": "45953a53d66a286352d052a7c2b6d73dd1c9ae96a093c6cc3d738bebc3929065",
-        "authors": [
-          "P. D. Seymour",
-          "D. J. A. Welsh"
-        ],
-        "locator": "Open Problem Garden 1757, discussion, paragraph two, final sentence",
-        "prior_credit": "The Garden and Pemantle credit the counterexample to P. D. Seymour and D. J. A. Welsh. Choe and Wagner give the binary representation and the strict count comparison."
-      },
       "reading": {
         "en": {
           "statement": "There is a finite matroid with distinct ground elements $e,f$ such that a basis $B$ chosen uniformly from all bases satisfies $\\Pr(e,f\\in B)>\\Pr(e\\in B)\\Pr(f\\in B)$.",
@@ -36,7 +23,44 @@
           "title": "某些拟阵的均匀随机基中存在正相关的元素对",
           "value": "严格反向不等式说明平衡拟阵的结论不能推广到所有拟阵。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Equality cannot witness failure. Loops and coloops give zero covariance.",
+        "correspondence": {
+          "conclusion": "There is a finite matroid with distinct ground elements $e,f$ such that a basis $B$ chosen uniformly from all bases satisfies $\\Pr(e,f\\in B)>\\Pr(e\\in B)\\Pr(f\\in B)$.",
+          "correspondence": "After multiplication by the square of the positive basis count, the product of single counts is strictly smaller than the joint count times the total.",
+          "definitions": "A finite ground set can be labelled by an initial segment of the natural numbers. Each count is the number of bases containing the prescribed subset.",
+          "hypotheses": "The matroid need not be balanced. Every basis has the same weight. The two inclusion indicators must have strictly positive covariance.",
+          "reviewer": "site-review-aCSQjloMhu0H1GqlSOiejPopd37lNdtWI9ikCFfwTpc",
+          "scope": "The final sentence negates the pairwise inequality for general matroids. An existential strict reverse inequality supplies the counterexample described there. This is a written result.",
+          "source_statement": "There is a finite matroid with distinct ground elements $e,f$ such that a basis $B$ chosen uniformly from all bases satisfies $\\Pr(e,f\\in B)>\\Pr(e\\in B)\\Pr(f\\in B)$."
+        },
+        "dependencies": "Finite matroids, bases and set cardinalities.",
+        "domains": "All finite matroids up to relabelling, with two distinct elements of the ground set.",
+        "evidence": {
+          "audit_sha256": "928e6df57beb9fad088325b25f479174a5bdb38673b6882b054e6f782d7af616",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d17f7a95bdf74120504886421c351cf8400fa6c8babf29904e95e8691c5ab5d1"
+        },
+        "nonvacuity": "Every finite matroid has at least one basis. Both ground membership conditions and distinctness are part of the witness.",
+        "preparer": "site-publication-549a8b5cd0d8d7a605780ba46683d38a562db56a",
+        "reviewer": "site-review-aCSQjloMhu0H1GqlSOiejPopd37lNdtWI9ikCFfwTpc",
+        "source_sha256": "45953a53d66a286352d052a7c2b6d73dd1c9ae96a093c6cc3d738bebc3929065",
+        "target_digest": "f2d37f75ff6bb6e0a8bcd67971a8ef3485266d2ec46a7ecf92d1fabade275b9c"
+      },
+      "source": {
+        "authors": [
+          "P. D. Seymour",
+          "D. J. A. Welsh"
+        ],
+        "locator": "Open Problem Garden 1757, discussion, paragraph two, final sentence",
+        "path": "README.md",
+        "prior_credit": "The Garden and Pemantle credit the counterexample to P. D. Seymour and D. J. A. Welsh. Choe and Wagner give the binary representation and the strict count comparison.",
+        "revision": "549a8b5cd0d8d7a605780ba46683d38a562db56a",
+        "sha256": "45953a53d66a286352d052a7c2b6d73dd1c9ae96a093c6cc3d738bebc3929065"
+      },
+      "state": "ready",
+      "target_digest": "f2d37f75ff6bb6e0a8bcd67971a8ef3485266d2ec46a7ecf92d1fabade275b9c"
     }
   }
 }
